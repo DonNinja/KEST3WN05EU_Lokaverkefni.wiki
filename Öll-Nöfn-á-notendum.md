@@ -1,6 +1,7 @@
 $notendur = Import-Csv .\lokaverk_notendur.csv
 $notendanofnNem = @()
  foreach ($n in $notendur) {
+
     $tala = 1
     $NameLength = $n.Nafn.Length
     
@@ -28,5 +29,7 @@ $notendanofnNem = @()
             $notendanafnNem = ($FName[0] + $FName[1] + $Lname[0] + $Lname[1] + $tala).ToLower()
         }
         $notendanofnNem += $notendanafnNem
+
     }
+
 }
