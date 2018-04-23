@@ -1,1 +1,5 @@
-Welcome to the KEST3WN05EU_Lokaverkefni wiki!
+16/04/2018 - Ég reiknaði ip töluna fyrir 2000 notendur
+
+18/04/2018 - Settum upp DHCP og bjuggum til powershell functions
+
+23/04/2018 - 
