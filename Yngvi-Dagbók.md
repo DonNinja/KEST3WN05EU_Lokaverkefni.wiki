@@ -2,4 +2,4 @@
 
 18/04/2018 - Settum upp DHCP og bjuggum til powershell functions
 
-23/04/2018 - 
+23/04/2018 - Unnum í notendaskriftunni að breyta íslenskum stöfum í enska
