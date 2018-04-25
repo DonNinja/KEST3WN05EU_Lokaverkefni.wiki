@@ -69,3 +69,6 @@ foreach($n in $notendur) {
             
             $samname
         }
+
+
+https://pastebin.com/52Wq5NYu
