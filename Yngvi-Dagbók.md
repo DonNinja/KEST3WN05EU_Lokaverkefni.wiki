@@ -7,3 +7,5 @@
 30/04/2018 - Unnum í notendaskriftunni
 
 02/05/2018 - Unnum í notendaskriftunni
+
+07/05/2018 - Kláruðum notendaskriftuna
